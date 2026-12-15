@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 880" width="1200" height="880">
+  <title>虚构社区 · 规划示意图</title>
+  <desc>四个分区，每区两栋，坐标和户位仅用于演示。</desc>
+  <defs>
+    <g id="tree">
+      <ellipse cx="4" cy="5" rx="12" ry="11" fill="#5e8467" opacity=".14"/>
+      <circle r="11" fill="#8cb594"/><circle cx="-3" cy="-3" r="7" fill="#a7cba8"/>
+    </g>
+    <g id="row">
+      <use xlink:href="#tree"/><use xlink:href="#tree" x="32"/><use xlink:href="#tree" x="64"/>
+      <use xlink:href="#tree" x="96"/><use xlink:href="#tree" x="128"/>
+    </g>
+    <g id="block">
+      <rect x="-146" y="-32" width="292" height="76" rx="6" fill="#284d62" opacity=".22"/>
+      <rect x="-150" y="-38" width="292" height="76" rx="6" fill="#f8f4e8" stroke="#a99676" stroke-width="3"/>
+      <path d="M-140 -28H132V28H-140Z M-4 -28V28 M-72 -28V28 M64 -28V28" fill="none" stroke="#d8c9b1" stroke-width="3"/>
+      <path d="M-130 38h32m184 0h32" stroke="#9b825e" stroke-width="7"/>
+    </g>
+    <g id="lot">
+      <rect width="540" height="380" rx="26" fill="#e2ecd9" stroke="#fff" stroke-width="6"/>
+      <rect x="64" y="44" width="412" height="285" rx="34" fill="none" stroke="#fffef5" stroke-width="14"/>
+      <path d="M0 190H540M270 0V380" stroke="#fffef5" stroke-width="12"/>
+      <rect x="108" y="167" width="140" height="46" rx="23" fill="#bddbc0"/>
+      <rect x="292" y="167" width="140" height="46" rx="23" fill="#a1d0d6"/>
+      <use xlink:href="#row" x="112" y="22"/><use xlink:href="#row" x="300" y="22"/>
+      <use xlink:href="#row" x="112" y="353"/><use xlink:href="#row" x="300" y="353"/>
+      <use xlink:href="#row" transform="translate(32 218) rotate(90)"/>
+      <use xlink:href="#row" transform="translate(508 35) rotate(90)"/>
+      <use xlink:href="#block" x="270" y="105"/><use xlink:href="#block" x="270" y="270"/>
+    </g>
+  </defs>
+  <rect width="1200" height="880" rx="32" fill="#bdc9c4"/>
+  <path d="M600 0V880M0 430H1200" stroke="#faf6e8" stroke-width="3" stroke-dasharray="18 13"/>
+  <use xlink:href="#lot" x="40" y="30"/><use xlink:href="#lot" x="620" y="30"/>
+  <use xlink:href="#lot" x="40" y="450"/><use xlink:href="#lot" x="620" y="450"/>
+  <g fill="#668371" font-family="system-ui,sans-serif" font-weight="700" font-size="42">
+    <text x="59" y="86">A</text><text x="639" y="86">B</text>
+    <text x="59" y="506">C</text><text x="639" y="506">D</text>
+  </g>
+  <path d="M1180 28l-12 41 12-8 12 8z" fill="#395865"/>
+  <text font-family="sans-serif" font-size="18" fill="#395865" x="1173" y="90">N</text>
+  <text x="600" y="873" text-anchor="middle" font-family="sans-serif" font-size="16" letter-spacing="4" fill="#344e52">DEMO  /  示意图</text>
+</svg>
